@@ -5,3 +5,44 @@
 # https://translate.discourse.org/
 
 sv:
+  gif:
+    modal_title: "Sök efter GIF-bilder"
+    query: "Sökord"
+    insert: "Infoga valda bilder"
+    composer_title: "Sök efter GIF-bilder"
+    no_results: "Ange ett sökord i rutan ovan för att söka efter GIF-bilder."
+    bad_api_key: "Ogiltig API-nyckel för $api_provider. Webbplatsens administratörer: kontrollera nyckeln och/eller ert $api_provider-konto."
+    error_rate_limit: "Vi har nått webbplatsens gräns för API-anrop till $api_provider. Vänta en stund och försök igen. Kontakta webbplatsens administratör om problemet kvarstår."
+    error_search_too_long: "Förkorta sökningen till färre än 50 tecken och försök igen."
+    categories_error: "Kategorierna kunde inte läsas in."
+    browse_categories: "Bläddra efter kategori"
+  theme_metadata:
+    settings:
+      api_provider: "Vilken GIF-leverantör ska användas?"
+      giphy_api_key: "GIPHY: API-nyckel"
+      giphy_file_format: "GIPHY: Bildformat. WEBP-filer är mindre och läses in snabbare, medan GIF fungerar även i äldre webbläsare."
+      giphy_size_variant: >
+        GIPHY: Välj storleksvariant utifrån webbplatsens uppladdningsgräns. <ul> <li>downsized = Under 2MB</li> <li>downsized_medium = Under 5MB (rekommenderas för de flesta webbplatser)</li> <li>downsized_large = Under 8MB</li> <li>original = Full storlek utan gräns</li> <ul>
+      giphy_content_rating: >
+        GIPHY: Innehållsklassning för sökresultat. Läs mer på <a target="_blank" rel="noreferrer noopener" href="https://developers.giphy.com/docs/optional-settings#rating">https://developers.giphy.com/docs/optional-settings#rating</a>.
+      giphy_locale: "GIPHY: Språk för sökningen. Anpassar sökningen efter innehåll från olika regioner. Ange webbplatsens standardspråk."
+      limit_infinite_search_results: "Begränsa antalet GIF-resultat som hämtas när användaren rullar nedåt, för att undvika att leverantörens gräns för API-anrop överskrids."
+      max_results_limit: 'Tenor och GIPHY: När ”Begränsa antalet GIF-resultat” är aktiverat fortsätter sökningen tills högst så här många GIF-resultat har hämtats. Varje API-anrop hämtar 24 resultat, <i>till exempel: 240 som maxgräns: 240 / 24 = 10 API-anrop</i>.'
+      tenor_api_key: >
+        Tenor: API-nyckel för V2. Anvisningar för hur du hämtar en finns i <a target="_blank" rel="noreferrer noopener" href='https://meta.discourse.org/t/discourse-gifs-component/158738'>Discourse Meta - Discourse Gifs</a>. <br/><br/> <b>Observera: Om du använder en äldre Tenor V1-API-nyckel ska du skapa en ny API-nyckel för V2</b>
+      tenor_client_key: "Tenor: (valfritt) en sträng som du själv anger för att identifiera integreringen"
+      tenor_file_detail: >
+        Tenor: Bildformat <ul> <li>gif = Full storlek, högsta kvalitet (störst filer)</li> <li>mediumgif = Full storlek med komprimering som minskar filstorleken (rekommenderas för de flesta webbplatser)</li> <li>tinygif = Förminskad till 220px bredd (mindre filer)</li> <li>nanogif = Förminskad till 90px höjd (minst filer)</li> <ul>
+      tenor_content_filter: >
+        Tenor: Säkerhetsnivå för innehåll i Tenors resultat. Läs mer i <a target="_blank" rel="noreferrer noopener" href="https://developers.google.com/tenor/guides/content-filtering">Tenors API-guider</a>.
+      tenor_country: >
+        Tenor: Landkod med två bokstäver för begäran. Hitta landskoden på <a target="_blank" rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/ISO_3166-1#Current_codes">Wikipedia - ISO_3166-1</a>.
+      tenor_locale: >
+        Tenor: Språk för sökningen. Du kan ange en landskod (valfritt) för att skilja mellan dialekter.<br/><br/> Formatet måste vara ”xx_YY”, där ”xx” är <b>obligatorisk</b> <a target="_blank" rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes">språkkod</a> och ”_YY” är <b>valfri</b> <a target="_blank" rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/ISO_3166-1#Current_codes">landskod</a>. Läs mer om lokalisering för Tenor i <a target="_blank" rel="noreferrer noopener" href="https://developers.google.com/tenor/guides/localization">Tenors API-guider</a>.
+      klipy_api_key: "Klipy: API-nyckel. Hämta en från ditt Klipy-konto."
+      klipy_file_detail: "Klipy: Bildformat. WebP-filer är mindre och läses in snabbare, medan GIF fungerar även i äldre webbläsare."
+      klipy_content_filter: "Klipy: Säkerhetsnivå för innehåll i sökresultat."
+      klipy_country: >
+        Klipy: Landkod med två bokstäver för begäran. Hitta landskoden på <a target="_blank" rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/ISO_3166-1#Current_codes">Wikipedia - ISO_3166-1</a>.
+      klipy_locale: >
+        Klipy: Språk för sökningen. Du kan ange en landskod (valfritt) för att skilja mellan dialekter.<br/><br/> Formatet måste vara ”xx_YY”, där ”xx” är <b>obligatorisk</b> <a target="_blank" rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes">språkkod</a> och ”_YY” är <b>valfri</b> <a target="_blank" rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/ISO_3166-1#Current_codes">landskod</a>.
